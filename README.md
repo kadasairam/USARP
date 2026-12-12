@@ -1,6 +1,8 @@
-# USARP Agency website
+# USARP Agency website — v2 (12 Dec 2026)
 
-Landing page for usarp.agency: services, pricing, packages, enquiry form, WhatsApp button.
+**v2 changes:** services cut to the 5 core services (Websites, Local SEO & Google Business Profile, Social media, Google & Meta Ads, AI automation & lead follow-up); starting prices; packages Launch ₹9,999 / Grow ₹15,999 / Grow + AI ₹19,999; founder-led + AI wording (no team claims); FAQ updated (AI question added); YouTube, custom software, branding, e-commerce and the web-app card removed. `assets/images/usarp-dev.webp` is no longer used.
+
+Landing page for usarp.in: services, pricing, packages, enquiry form, WhatsApp button.
 
 ## Folder structure
 
@@ -30,7 +32,7 @@ All in `assets/js/main.js`:
 
 1. Upload the **contents** of this folder to your hosting root (or deploy the folder to Cloudflare Pages).
 2. Keep the folder structure as it is; the page uses relative paths like `assets/images/...`.
-3. Submit `https://usarp.agency/sitemap.xml` in Google Search Console.
+3. Submit `https://usarp.in/sitemap.xml` in Google Search Console.
 4. Update `lastmod` in `sitemap.xml` when the page changes.
 
 ## Previewing locally
